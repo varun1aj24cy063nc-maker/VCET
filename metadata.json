@@ -1,0 +1,6 @@
+{
+  "name": "ClarityAI – Intelligent Human-Agent Interaction System",
+  "description": "Hybrid NLP and Gemini human-agent interaction system with ambiguity detection, contextual clarification, SQLite session memory, and reproducible baseline evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
